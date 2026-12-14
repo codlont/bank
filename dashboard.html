@@ -480,6 +480,24 @@ body{background:linear-gradient(115deg,#f5f8ff,#edf3ff 60%,#e8f0ff)}
 @media(max-width:390px){.more-welcome{padding:20px}.more-welcome-art{display:none}.more-account-row{gap:8px}.more-account-row>strong{font-size:10px}.more-copy{padding:7px}.more-service-card>b{font-size:11px}}
 </style>
 <style id="security-pending-first-paint">#customer-dashboard-shell[hidden]{display:none!important}#login-security-gate:not([hidden]){display:flex}body.security-pending{min-height:100vh;background:#f4f7ff}</style>
+
+<style id="secure-access-avatar-circle-fix">
+/* Secure Access profile photo: fixed square dimensions and a true circular crop. */
+#login-security-gate .security-profile-head{align-items:center!important}
+#login-security-gate .security-avatar{
+ width:48px!important;height:48px!important;min-width:48px!important;min-height:48px!important;
+ max-width:48px!important;max-height:48px!important;aspect-ratio:1/1!important;
+ flex:0 0 48px!important;display:grid!important;place-items:center!important;
+ border-radius:50%!important;overflow:hidden!important;box-sizing:border-box!important;
+}
+#login-security-gate .security-avatar img{
+ display:block!important;width:100%!important;height:100%!important;
+ min-width:100%!important;min-height:100%!important;max-width:100%!important;max-height:100%!important;
+ aspect-ratio:1/1!important;object-fit:cover!important;object-position:center!important;
+ border-radius:50%!important;overflow:hidden!important;box-sizing:border-box!important;
+}
+</style>
+
 </head>
 <body data-current-page="overview" class="security-pending">
 <div id="login-security-gate" hidden role="dialog" aria-modal="true" aria-labelledby="security-title">
