@@ -1,4 +1,4 @@
--- Run this script in the Supabase SQL Editor for the Bank demo project.
+-- Run this script in the Supabase SQL Editor for the Bank sandbox project.
 -- This function performs a simulated withdrawal only; it never connects to a payment network.
 -- SECURITY INVOKER keeps the caller's RLS permissions in force.
 
