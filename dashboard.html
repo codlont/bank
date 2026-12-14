@@ -281,7 +281,26 @@ body[data-current-page]:not([data-current-page="overview"]) main{padding-top:cla
 #subView[data-section="transfers"]>.section-title{display:flex!important}
 
 /* Re-trigger deployment for standalone history and transfer page updates. */
-.notification-panel{position:fixed;z-index:500;top:86px;right:clamp(12px,4vw,38px);width:min(390px,calc(100vw - 24px));max-height:min(70vh,560px);overflow:auto;background:#fff;border:1px solid #e6eaf2;border-radius:18px;box-shadow:0 18px 55px #10234a24;padding:18px;opacity:0;transform:translateY(-8px);transition:.18s ease}.notification-panel.open{opacity:1;transform:translateY(0)}.notification-panel-head{display:flex;justify-content:space-between;align-items:center;font-size:16px;color:#102044}.notification-panel-head button{width:34px;height:34px;border:0;border-radius:50%;background:#f1f4fa;font-size:22px;color:#334}.notification-panel-empty{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:#1b2b50}.notification-panel-empty span{width:44px;height:44px;border-radius:50%;background:#edf7f0;color:#258052;display:grid;place-items:center;font-size:22px}.notification-panel-empty small{color:#77819a;font-size:12px}@media(max-width:600px){.notification-panel{top:82px;left:12px;right:12px;width:auto;max-height:calc(100dvh - 110px)}}.history-pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 0;margin-top:10px;border-top:1px solid var(--line)}.history-pagination button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 13px;font-size:11px;font-weight:700;color:var(--ink)}.history-pagination button:disabled{opacity:.35}.history-pagination span{font-size:11px;color:var(--muted);text-align:center}</style>
+.notification-panel{position:fixed;z-index:500;top:86px;right:clamp(12px,4vw,38px);width:min(390px,calc(100vw - 24px));max-height:min(70vh,560px);overflow:auto;background:#fff;border:1px solid #e6eaf2;border-radius:18px;box-shadow:0 18px 55px #10234a24;padding:18px;opacity:0;transform:translateY(-8px);transition:.18s ease}.notification-panel.open{opacity:1;transform:translateY(0)}.notification-panel-head{display:flex;justify-content:space-between;align-items:center;font-size:16px;color:#102044}.notification-panel-head button{width:34px;height:34px;border:0;border-radius:50%;background:#f1f4fa;font-size:22px;color:#334}.notification-panel-empty{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:#1b2b50}.notification-panel-empty span{width:44px;height:44px;border-radius:50%;background:#edf7f0;color:#258052;display:grid;place-items:center;font-size:22px}.notification-panel-empty small{color:#77819a;font-size:12px}@media(max-width:600px){.notification-panel{top:82px;left:12px;right:12px;width:auto;max-height:calc(100dvh - 110px)}}.history-pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 0;margin-top:10px;border-top:1px solid var(--line)}.history-pagination button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 13px;font-size:11px;font-weight:700;color:var(--ink)}.history-pagination button:disabled{opacity:.35}.history-pagination span{font-size:11px;color:var(--muted);text-align:center}
+
+/* profile-avatar-round-fix: keep every customer profile photo perfectly circular */
+.avatar,.profile-large,.profile-avatar-large,.profile-avatar-large.has-photo,
+.user-chip .avatar,.profile-row .profile-large{
+ width:64px!important;height:64px!important;min-width:64px!important;min-height:64px!important;
+ aspect-ratio:1/1!important;flex:0 0 64px!important;border-radius:50%!important;
+ overflow:hidden!important;box-sizing:border-box!important;object-fit:cover!important;
+}
+.avatar,.profile-large,.profile-avatar-large{display:grid;place-items:center}
+.profile-avatar-large img,.profile-large img,.avatar img{
+ display:block!important;width:100%!important;height:100%!important;
+ min-width:100%!important;min-height:100%!important;max-width:none!important;
+ aspect-ratio:1/1!important;object-fit:cover!important;border-radius:50%!important;
+}
+@media(max-width:600px){
+ .profile-avatar-large,.profile-avatar-large.has-photo{width:56px!important;height:56px!important;min-width:56px!important;min-height:56px!important;flex:0 0 56px!important}
+}
+
+</style>
 <style id="reference-home-design">
 :root{--blue:#0757e8;--navy:#071b62;--ink:#101a35;--muted:#66718d;--line:#e4eafb;--green:#0ca968}
 *{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif!important}
